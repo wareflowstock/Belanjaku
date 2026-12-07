@@ -1,5 +1,8 @@
 # Belanjaku — Belanja & Keuangan Harian
 
+**Website:** https://belanjaku-nu.vercel.app  
+**Source:** https://github.com/wareflowstock/Belanjaku
+
 Website belanja sayur, catatan uang masuk/keluar, dan tabungan. Dibangun dengan Vite + Supabase Auth + Supabase Postgres, siap deploy Vercel.
 
 ## Fitur
